@@ -75,12 +75,14 @@ section{padding:clamp(48px,7vw,96px) 0}
 .h2{font-size:clamp(40px,5.6vw,72px)}
 .h2 .r{color:var(--red)}
 .intro{font-size:clamp(19px,1.8vw,22px);max-width:36em;margin-top:18px}
-.tip{display:flex;gap:16px;align-items:flex-start;margin-top:26px;max-width:46em;background:var(--yellow);border-radius:24px;padding:18px 22px}
-.tip .tl{font:400 22px/1 var(--mogi);flex:none;padding-top:3px}
+.tip{display:flex;gap:16px;align-items:flex-start;margin-top:26px;max-width:46em;background:#fff;border:1.5px solid var(--ink);border-radius:24px;padding:18px 22px}
+.tip .tl{font:400 22px/1 var(--mogi);flex:none;padding-top:3px;color:var(--red)}
 .tip p{margin:0;font-size:18px}
 .tip a{font-weight:600;text-underline-offset:3px}
 .tip .labels{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.tip .labels span{background:var(--paper);border-radius:999px;padding:3px 12px;font-size:15px}
+.tip .labels span{border-radius:999px;padding:6px 14px 5px;font:600 15px/1.1 var(--cond);letter-spacing:.03em;text-transform:uppercase;color:#fff}
+.tip .labels .ontmoet{background:var(--sage)}.tip .labels .beweegt{background:var(--red)}.tip .labels .kunst{background:var(--pink);color:var(--ink)}.tip .labels .vergroent{background:var(--purple)}
+.tip .labels .helpt{background:var(--yellow);color:var(--ink)}.tip .labels .speelt{background:var(--green)}.tip .labels .toen{background:var(--ink)}.tip .labels .eet{background:var(--orange)}
 @media(max-width:560px){.tip{flex-direction:column;gap:6px}}
 .badges{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);margin-top:clamp(36px,5vw,60px)}
 .badge{display:grid;grid-template-rows:auto auto;gap:16px;align-content:start}
@@ -233,7 +235,7 @@ footer .mogi{font-size:24px}
       <div class="tl">Tip!</div>
       <div>
         <p>Laat je ook inspireren door de labels van het feestjaar Wij Vieren 50 op <a href="https://lunetten.nl/lunetten50">lunetten.nl/lunetten50</a>.</p>
-        <div class="labels"><span>Lunetten Ontmoet</span><span>Lunetten Beweegt</span><span>Uit de kunst</span><span>Lunetten Vergroent</span><span>Lunetten Helpt</span><span>Lunetten Speelt</span><span>Lunetten Toen, Nu &amp; Later</span><span>Lunetten Eet</span></div>
+        <div class="labels"><span class="ontmoet">Lunetten Ontmoet</span><span class="beweegt">Lunetten Beweegt</span><span class="kunst">Uit de kunst</span><span class="vergroent">Lunetten Vergroent</span><span class="helpt">Lunetten Helpt</span><span class="speelt">Lunetten Speelt</span><span class="toen">Lunetten Toen, Nu &amp; Later</span><span class="eet">Lunetten Eet</span></div>
       </div>
     </div>
 
